@@ -1,6 +1,6 @@
 {
-    "version":  "2.3.2",
-    "notes":  "Trapex Dashboard Overhaul",
-    "downloadUrl":  "https://github.com/askerdk22/trapex-updates/releases/download/v2.3.2/TrapexSetup-2.3.2.exe",
-    "sha256":  "17c466e760be0951c468c7fff9de5771e5d28f33ccf8c730c3e85388f743f7b4"
+    "version":  "2.3.3",
+    "notes":  "Stor plantegning, zoom og tydelig sensorstatus",
+    "downloadUrl":  "https://github.com/askerdk22/trapex-updates/releases/download/v2.3.3/TrapexSetup-2.3.3.exe",
+    "sha256":  "cfee3c16c635c4fff6bb6ef9cb7e96b827da5ed0f58068431258d3d03994b0c6"
 }
