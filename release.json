@@ -1,6 +1,6 @@
 {
-    "version":  "2.4.0",
+    "version":  "2.4.1",
     "notes":  "Stor plantegning, zoom og tydelig sensorstatus",
-    "downloadUrl":  "https://github.com/askerdk22/trapex-updates/releases/download/v2.4.0/TrapexSetup-2.4.0.exe",
-    "sha256":  "c23181fb0221c529fe5f200963bdf4554b996361c87e301b283a3fa37f413831"
+    "downloadUrl":  "https://github.com/askerdk22/trapex-updates/releases/download/v2.4.1/TrapexSetup-2.4.1.exe",
+    "sha256":  "e2216393c208f2e6df7e53a1be6a7e46441f5df685bbf72e20ec3849e3b2b4c6"
 }
