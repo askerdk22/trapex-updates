@@ -1,6 +1,6 @@
 {
-    "version":  "2.3.0",
-    "notes":  "Første officielle version af Trapex Desktop",
-    "downloadUrl":  "https://github.com/askerdk22/trapex-updates/releases/download/v2.3.0/TrapexSetup-2.3.0.exe",
-    "sha256":  "9779485b9dff4e19e5db00dd2cc6ba6404fcf3c53076fd5b57c25d3f6f783811"
+    "version":  "2.3.1",
+    "notes":  "Test af opdateringsknap",
+    "downloadUrl":  "https://github.com/askerdk22/trapex-updates/releases/download/v2.3.1/TrapexSetup-2.3.1.exe",
+    "sha256":  "5e77aa4ec2dc24a65688e7bda46ad3a20ec03161d2831805309df2b1341e358c"
 }
